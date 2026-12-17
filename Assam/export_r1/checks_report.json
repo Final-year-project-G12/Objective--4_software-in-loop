@@ -1,0 +1,36 @@
+{
+  "restart_A_max_dT_C": 0,
+  "restart_A_max_dh_Jkg": 0,
+  "restart_A_actions_equal": true,
+  "restart_A_pass": true,
+  "restart_B_max_dTtop_C": 0,
+  "restart_B_max_dEstored_kWh": 0,
+  "restart_B_melt_fraction_at_start": 0,
+  "restart_B_pass": true,
+  "closure_B0_total_residual_pct": 2.6288291824912896E-11,
+  "closure_B0_max_hourly_residual_Wh": 2.0952484192093834E-10,
+  "closure_B0_pass": true,
+  "closure_DQN_total_residual_pct": 2.775705009455731E-11,
+  "closure_DQN_max_hourly_residual_Wh": 2.0952484192093834E-10,
+  "closure_DQN_pass": true,
+  "exp_hold_max_dev_vs_discrete_K": 9.7344354799133725E-13,
+  "exp_hold_max_dev_vs_exact_K": 0.00239451766694998,
+  "exp_hold_time_constant_h": 116.07270519170946,
+  "exp_hold_pass": true,
+  "zero_input_max_drift_C": 2.1316282072803006E-14,
+  "zero_input_max_dh_Jkg": 2.9103830456733704E-11,
+  "zero_input_pass": true,
+  "substep": {
+    "pcm": {
+      "change_pct": 0.00017850224435093161,
+      "gate_pct": 0.05,
+      "gate_met": true
+    },
+    "plain": {
+      "change_pct": -0.088122260704518215,
+      "gate_pct": 0.05,
+      "gate_met": false
+    }
+  },
+  "pass_all_except_substep": true
+}

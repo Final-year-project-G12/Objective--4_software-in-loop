@@ -12,8 +12,9 @@ This is emulated validation. No physical rig was used.
 | [`Tamilnadu/`](Tamilnadu/) | Tamil Nadu | single water node, 100 L / 2.5 m² | SAC | [`Tamilnadu/README.md`](Tamilnadu/README.md) |
 | [`Rajasthan/`](Rajasthan/) | Rajasthan | 10-node stratified tank, 50 L / 1.5 m² | DQN | [`Rajasthan/README.md`](Rajasthan/README.md) |
 | [`Uttarakhand/`](Uttarakhand/) | Uttarakhand | 10-node stratified tank, 50 L / 1.5 m², 50 °C target | PPO | [`Uttarakhand/README.md`](Uttarakhand/README.md) |
+| [`Assam/`](Assam/) | Assam | 10-node stratified tank, common 100 L / 2.0 m², 45 °C target, 4 regimes | B0 released; DQN benchmark | [`Assam/README.md`](Assam/README.md) |
 
-The three folders follow a similar layout (export script, `matlab/` sources, one export folder per
+The state folders follow a similar layout (export script, `matlab/` sources, one export folder per
 regime, reports) but not the same code, because the states' Objective 3 environments differ. Never mix files between them. Rajasthan also carries a SAC arm in all three regimes.
 
 ## What each state has

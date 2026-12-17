@@ -1,0 +1,5 @@
+controller,metric,o1_order,twin_rank_of_o1_order,spearman_vs_o1,spread
+B0,tau_hold45_mean_h,savE® OM49 > savE® OM46 > n-Tricosane (C23),[2 3 1],-0.5,0.667561129941248
+B0,tau_hold50_mean_h,savE® OM49 > savE® OM46 > n-Tricosane (C23),[3 1 2],-0.5,2.16169372323652
+B0,window_kWh,savE® OM49 > savE® OM46 > n-Tricosane (C23),[3 2 1],-1,18.5893041161448
+B0,delivered_kWh,savE® OM49 > savE® OM46 > n-Tricosane (C23),[3 2 1],-1,19.8126347806215

@@ -1,0 +1,63 @@
+{
+  "year": 2021,
+  "regime": 2,
+  "target_C": 45,
+  "incident_solar_kWh": 3184.0745799999991,
+  "collector_m2": 2,
+  "pcm": "n-Tricosane (C23)",
+  "pcm_mass_kg": 29.511316254609852,
+  "arms": [
+    {
+      "arm": "arm1_plain_B0",
+      "delivered_kWh": 1388.9838348527835,
+      "unmet_kWh": 351.85583389721762,
+      "window_kWh": 1151.5076294043226,
+      "shield_h": 76.083333333333329,
+      "shield_activations": 1826,
+      "hours_over_hard_limit": 0,
+      "thermal_efficiency_pct": 43.622842366110149,
+      "demand_coverage_pct": 79.788153945856166,
+      "collector_kWh": 1922.493144131256,
+      "melt_cycles": 0,
+      "pump_run_h": 3692.9166666666665,
+      "bypass_hours": 0,
+      "switches": 0,
+      "T_top_max_C": 72.329180490622477
+    },
+    {
+      "arm": "arm2_pcm_B0",
+      "delivered_kWh": 1523.4152085265946,
+      "unmet_kWh": 217.42446022340417,
+      "window_kWh": 1275.9790873437032,
+      "shield_h": 655.31944444444446,
+      "shield_activations": 240812,
+      "hours_over_hard_limit": 0,
+      "thermal_efficiency_pct": 47.844834354558209,
+      "demand_coverage_pct": 87.5103684660676,
+      "collector_kWh": 1915.1404248056583,
+      "melt_cycles": 284.7464080329965,
+      "pump_run_h": 3775.8402777777783,
+      "bypass_hours": 0,
+      "switches": 0,
+      "T_top_max_C": 72.722252805821668
+    },
+    {
+      "arm": "arm3_pcm_DQN",
+      "delivered_kWh": 1522.1722414315125,
+      "unmet_kWh": 218.66742731848575,
+      "window_kWh": 1274.8336627918584,
+      "shield_h": 468.44444444444446,
+      "shield_activations": 167318,
+      "hours_over_hard_limit": 0,
+      "thermal_efficiency_pct": 47.805797357658406,
+      "demand_coverage_pct": 87.4389680311284,
+      "collector_kWh": 1889.1982410689841,
+      "melt_cycles": 285.09338257384638,
+      "pump_run_h": 3735.5,
+      "bypass_hours": 915,
+      "switches": 568,
+      "T_top_max_C": 72.301519098376716
+    }
+  ],
+  "note": "arm 3 is the pre-registered R13 benchmark candidate, not a released controller; B0 is the released controller"
+}

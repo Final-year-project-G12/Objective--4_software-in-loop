@@ -1,0 +1,49 @@
+{
+  "regime": 2,
+  "year": 2021,
+  "hours": 8760,
+  "B0": {
+    "open_loop": {
+      "max_abs_record_diff": 4.9933532864088193E-9,
+      "max_abs_nodeT_diff_C": 5.0086157443729462E-11
+    },
+    "closed_loop": {
+      "action_agreement_pct": 100,
+      "max_abs_Ttop_diff_C": 4.9972470606007846E-11,
+      "delivered_kWh_matlab": 1523.4152085265946,
+      "delivered_kWh_python": 1523.4152085266358,
+      "abs_delivered_diff_kWh": 4.1211023926734922E-11,
+      "shield_h_matlab": 655.31944444444446,
+      "shield_h_python": 655.31944444444446,
+      "hard_h_matlab": 0,
+      "failsafe_hours_matlab": 0,
+      "bypass_h_matlab": 0,
+      "bypass_h_python": 0
+    }
+  },
+  "DQN": {
+    "open_loop": {
+      "max_abs_record_diff": 4.9708432925399393E-9,
+      "max_abs_nodeT_diff_C": 5.0107473725802265E-11
+    },
+    "closed_loop": {
+      "action_agreement_pct": 100,
+      "max_abs_Ttop_diff_C": 5.000089231543825E-11,
+      "delivered_kWh_matlab": 1522.1722414315125,
+      "delivered_kWh_python": 1522.172241431545,
+      "abs_delivered_diff_kWh": 3.2596290111541751E-11,
+      "shield_h_matlab": 468.44444444444446,
+      "shield_h_python": 468.44444444444446,
+      "hard_h_matlab": 0,
+      "failsafe_hours_matlab": 0,
+      "bypass_h_matlab": 915,
+      "bypass_h_python": 915,
+      "max_abs_obs_diff": 5.9986114520071965E-8
+    },
+    "policy_only": {
+      "action_agreement_pct": 100,
+      "hours_compared": 8760
+    }
+  },
+  "pass": true
+}

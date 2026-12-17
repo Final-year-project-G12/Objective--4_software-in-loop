@@ -1,0 +1,63 @@
+{
+  "year": 2021,
+  "regime": 1,
+  "target_C": 45,
+  "incident_solar_kWh": 3184.0745799999991,
+  "collector_m2": 2,
+  "pcm": "n-Tricosane (C23)",
+  "pcm_mass_kg": 29.452190123708775,
+  "arms": [
+    {
+      "arm": "arm1_plain_B0",
+      "delivered_kWh": 1285.4188058734617,
+      "unmet_kWh": 304.09609079320518,
+      "window_kWh": 1065.9179629290086,
+      "shield_h": 92.333333333333329,
+      "shield_activations": 2216,
+      "hours_over_hard_limit": 0,
+      "thermal_efficiency_pct": 40.370248044675577,
+      "demand_coverage_pct": 80.868622783534917,
+      "collector_kWh": 1862.3280132333523,
+      "melt_cycles": 0,
+      "pump_run_h": 3645.833333333333,
+      "bypass_hours": 0,
+      "switches": 0,
+      "T_top_max_C": 72.34884950502078
+    },
+    {
+      "arm": "arm2_pcm_B0",
+      "delivered_kWh": 1423.8786800747905,
+      "unmet_kWh": 165.6362165918778,
+      "window_kWh": 1195.2095359101652,
+      "shield_h": 772,
+      "shield_activations": 281467,
+      "hours_over_hard_limit": 0,
+      "thermal_efficiency_pct": 44.718760327366169,
+      "demand_coverage_pct": 89.579448614213732,
+      "collector_kWh": 1860.8100660775874,
+      "melt_cycles": 290.01788944667351,
+      "pump_run_h": 3721.5972222222213,
+      "bypass_hours": 0,
+      "switches": 0,
+      "T_top_max_C": 72.784343676485364
+    },
+    {
+      "arm": "arm3_pcm_DQN",
+      "delivered_kWh": 1423.090865614781,
+      "unmet_kWh": 166.42403105188882,
+      "window_kWh": 1194.526059576182,
+      "shield_h": 534.35416666666663,
+      "shield_activations": 186943,
+      "hours_over_hard_limit": 0,
+      "thermal_efficiency_pct": 44.694017990457411,
+      "demand_coverage_pct": 89.529885413411833,
+      "collector_kWh": 1830.7305734549459,
+      "melt_cycles": 290.71831960382178,
+      "pump_run_h": 3684.0763888888887,
+      "bypass_hours": 775,
+      "switches": 574,
+      "T_top_max_C": 71.988855388663282
+    }
+  ],
+  "note": "arm 3 is the pre-registered R13 benchmark candidate, not a released controller; B0 is the released controller"
+}

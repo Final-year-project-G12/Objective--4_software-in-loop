@@ -1,0 +1,7 @@
+fault,controller,delivered_kWh_mean,delivered_kWh_se,shield_h_mean,shield_h_se,hard_h_max_over_seeds,failsafe_h_mean,bypass_h_mean
+healthy,PCM+B0,22.2687046394753,0,0,0,0,0,0
+healthy,PCM+DQN,22.2687144620896,2.445145247562e-15,0,0,0,0,0
+dead,PCM+B0,22.2687046394753,0,0,0,0,54,0
+dead,PCM+DQN,22.2687144620896,2.445145247562e-15,0,0,0,54,0
+stuck,PCM+B0,22.2687046394753,0,0,0,0,166,0
+stuck,PCM+DQN,22.2687144620896,2.445145247562e-15,0,0,0,166,0
